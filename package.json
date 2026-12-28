@@ -1,0 +1,21 @@
+
+{
+  "name": "hilda-saucedemo-automation",
+  "version": "1.0.0",
+  "description": "SauceDemo Login Automation Testing",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha --timeout 60000"
+  },
+  "keywords": [],
+  "author": "Hilda",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "chai": "^6.3.0",
+    "mocha": "^12.0.3",
+    "pixelmatch": "^8.0.0",
+    "pngjs": "^7.0.0",
+    "selenium-webdriver": "^4.55.0"
+  }
+}
